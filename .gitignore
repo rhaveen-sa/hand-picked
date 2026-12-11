@@ -1,0 +1,22 @@
+# local machine links and big files
+model/distil-kit/llama-bin
+model/distil-kit/llama.cpp-src
+*.gguf
+*.safetensors
+models/
+# env and secrets
+.env
+.env.*
+!.env.example
+# python / node
+__pycache__/
+.venv/
+node_modules/
+dist/
+.DS_Store
+# private until Rhaveen confirms (real decisions, scrubbed)
+app/data/test.jsonl
+# distil balance and dataset IDs
+model/distil-kit/fieldproof-example/run-log.md
+# local model links
+model/gguf/
